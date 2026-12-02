@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 df = pd.read_csv("../data/facies_data.csv")
 print(df["Well Name"].unique())
 
-well = "SHRIMPLIN"
+well = "SHANKLE"
 # Оставляем только её данные
 well_data = df[df["Well Name"] == well]
 
