@@ -19,3 +19,5 @@ models/*.cbm
 results/**/*.png
 results/*.pdf
 results/**/*.csv
+
+/results/classifier_search/cache/
